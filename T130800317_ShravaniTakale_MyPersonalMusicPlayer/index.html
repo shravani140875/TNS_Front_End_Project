@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Music Player</title>
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="navbar-container">
+
+      <!-- Logo -->
+      <div class="logo">🎵Vibefy</div>
+
+      <!-- Navigation Menu -->
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Playlist</a></li>
+        <li><a href="#">Favorites</a></li>
+        <li><a href="#">Albums</a></li>
+      </ul>
+
+      <!-- Search Bar -->
+      <div class="search-box">
+        <input type="text" id="searchBox" placeholder="Search songs..." />
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <div class="container">
+    <main>
+
+      <!-- ===== Now Playing Section ===== -->
+      <div class="now-playing">
+        <!-- Album Image -->
+        <img id="albumImage" src="" alt="Album Art">
+
+        <!-- Song Info -->
+        <div id="songInfo">
+          <h2 id="title">Song Title</h2>
+          <p id="artist">Artist</p>
+        </div>
+
+        <!-- Audio Player -->
+        <audio id="audio"></audio>
+
+        <!-- Player Controls -->
+        <div class="controls">
+          <button id="prev">⏮️</button>
+          <button id="playPause">⏯️</button>
+          <button id="next">⏭️</button>
+          <button id="favoriteBtn" class="control-btn">❤</button>
+        </div>
+      </div>
+
+      <!-- ===== Playlist Section ===== -->
+      <h3>#SongPlaylist</h3>
+      <ul class="playlist" id="playlist">
+        <li>
+          <img src="assets/images/finesse.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Finesse</span>
+            <span class="song-artist">Bruno Mars, Cardi-B</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/ikon.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Love Scenario</span>
+            <span class="song-artist">iKON</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/fujii.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Shinunoga E-Wa</span>
+            <span class="song-artist">Fujii Kaze</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/apt.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">APT.</span>
+            <span class="song-artist">ROSE, Bruno Mars</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/blue.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Blue</span>
+            <span class="song-artist">Yung Kai</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/free.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Free</span>
+            <span class="song-artist">Rumi, Jinu</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/soda_pop.jpeg" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Soda Pop</span>
+            <span class="song-artist">Saja Boyz</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/this_is_what_you_came_for.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">This Is What You Came For</span>
+            <span class="song-artist">Calvin Harris, Rihanna</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/we_don't_talk_anymore.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">We Don't Talk Anymore</span>
+            <span class="song-artist">Charlie Puth, Selena Gomez</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/psy.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Gangnam Style</span>
+            <span class="song-artist">PSY</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/too_sweet.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Too Sweet</span>
+            <span class="song-artist">Hozier</span>
+          </div>
+        </li>
+        
+        <li>
+          <img src="assets/images/baby.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Baby</span>
+            <span class="song-artist">Justin Bieber</span>
+          </div>
+        </li>
+
+        <li>
+          <img src="assets/images/attention.png" alt="Album cover">
+          <div class="song-info">
+            <span class="song-title">Attention</span>
+            <span class="song-artist">Charlie Puth</span>
+          </div>
+        </li>
+      </ul>
+
+      <!-- ===== Favorites Playlist Section ===== -->
+      <div class="favorites-playlist">
+        <h3>#FavoriteSongs❤</h3>
+        <ul>
+          <li>
+            <img src="assets/images/free.png" alt="Album cover">
+            <div class="song-info">
+              <span class="song-title">Free</span>
+              <span class="song-artist">Rumi, Jinu</span>
+            </div>
+          </li>
+
+          <li>
+            <img src="assets/images/blue.png" alt="Album cover">
+            <div class="song-info">
+              <span class="song-title">Blue</span>
+              <span class="song-artist">Yung Kai</span>
+            </div>
+          </li>
+
+          <li>
+            <img src="assets/images/apt.png" alt="Album cover">
+            <div class="song-info">
+              <span class="song-title">APT.</span>
+              <span class="song-artist">ROSE,Bruno Mars</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="songs.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+
+

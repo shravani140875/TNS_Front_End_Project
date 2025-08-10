@@ -1,0 +1,275 @@
+/* -------------------------------------------------
+   RESET & BASE STYLES
+------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(90deg, #dd8484, #96e7e7, #fc87fc);
+  background-size: 400% 400%;
+  animation: bgAnimation 15s ease infinite;
+  color: white;
+}
+
+/* Smooth background animation */
+@keyframes bgAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h3 {
+  font-size: 30px;
+  font-family: 'Trebuchet MS';
+  color: #1e1e1e;
+  font-weight: bolder;
+  text-align: center;
+}
+
+/* -------------------------------------------------
+   NAVBAR STYLING
+------------------------------------------------- */
+.navbar {
+  background-color: #1f1f1f;
+  padding: 15px 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo with moving gradient text */
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: 'Trebuchet MS';
+  text-decoration: none;
+  background: linear-gradient(90deg, #ff4d4d, #ffcc00, #1db954, #00ffff, #ff4dff);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientText 6s ease infinite;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.5),
+               0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+@keyframes gradientText {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  font-family: 'Trebuchet MS';
+  text-decoration: none;
+  color: #ccc;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #77fda6;
+}
+
+/* Search box */
+.search-box input {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: white;
+  outline: none;
+  background: linear-gradient(90deg, #3a2e2e, #415555, #633263);
+  color: white;
+  font-size: 20px;
+  font-family: 'Trebuchet MS';
+}
+
+.search-box input::placeholder {
+  color: #fffdfd;
+}
+
+/* Responsive navbar adjustments */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .search-box { display: none; }
+}
+
+/* -------------------------------------------------
+   MAIN PLAYER SECTION
+------------------------------------------------- */
+.container {
+  padding: 20px;
+}
+
+/* Now playing display */
+.now-playing {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e1e1e;
+  font-family: 'Trebuchet MS';
+  font-size: 20px;
+}
+
+.now-playing img {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+audio {
+  display: none; /* Hide native audio controls */
+}
+
+/* Playback controls */
+.controls {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.controls button {
+  background-color: #664f4f;
+  border: black;
+  padding: 10px 15px;
+  margin: 0 5px;
+  width: 50px; /* Equal width */
+  height: 50px; /* Equal height */
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* -------------------------------------------------
+   PLAYLIST STYLING
+------------------------------------------------- */
+.playlist {
+  list-style: none;
+  padding: 40px;
+}
+
+.playlist li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #221e1e, #374b4b, #513551);
+  padding: 10px 15px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.playlist li:hover {
+  background-color: #333;
+  box-shadow: 0 0 10px #72f6a0, 0 0 20px #72f6a0;
+  transform: scale(1.05);
+}
+
+.playlist img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.song-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.song-title {
+  font-family: 'Trebuchet MS';
+  font-weight: bold;
+  font-size: 16px;
+  text-align: right;
+}
+
+.song-artist {
+  font-family: 'Trebuchet MS';
+  font-style: italic;
+  font-size: 13px;
+  opacity: 0.8;
+  text-align: right;
+}
+
+/* -------------------------------------------------
+   FAVORITES PLAYLIST
+------------------------------------------------- */
+.favorites-playlist {
+  list-style: none;
+  padding: 40px;
+}
+
+.favorites-playlist ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.favorites-playlist li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #221e1e, #374b4b, #513551);
+  padding: 10px 15px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.favorites-playlist li:hover {
+  background-color: #333;
+  box-shadow: 0 0 10px #72f6a0, 0 0 20px #72f6a0;
+  transform: scale(1.05);
+}
+
+.favorites-playlist img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.favorites-playlist .song-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.favorites-playlist .song-title {
+  font-family: 'Trebuchet MS';
+  font-weight: bold;
+  font-size: 16px;
+  text-align: right;
+}
+
+.favorites-playlist .song-artist {
+  font-family: 'Trebuchet MS';
+  font-style: italic;
+  font-size: 13px;
+  opacity: 0.8;
+  text-align: right;
+}
+
+
+
+
